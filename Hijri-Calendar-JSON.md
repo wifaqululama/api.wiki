@@ -80,9 +80,9 @@ import com.google.gson.annotations.SerializedName;
 @Generated("jsonschema2pojo")
 public class Year {
 
-@SerializedName("CE")
+@SerializedName("ce")
 @Expose
-public Double ce;
+public String ce;
 @SerializedName("months")
 @Expose
 public List<List<String>> months = null;
